@@ -24095,21 +24095,38 @@
                                                                       "children": [
                                                                         {
                                                                           "name": "B.1.1.529.2.86.1.1.11.1.3.1.1.10.1.7.2.1",
-                                                                          "children": [],
+                                                                          "children": [
+                                                                            {
+                                                                              "name": "B.1.1.529.2.86.1.1.11.1.3.1.1.10.1.7.2.1.1",
+                                                                              "children": [],
+                                                                              "compressed_name": "PJ.2.1.1",
+                                                                              "num_children": 0,
+                                                                              "nextstrain": "None",
+                                                                              "designationDate": "Unknown"
+                                                                            },
+                                                                            {
+                                                                              "name": "B.1.1.529.2.86.1.1.11.1.3.1.1.10.1.7.2.1.2",
+                                                                              "children": [],
+                                                                              "compressed_name": "PJ.2.1.2",
+                                                                              "num_children": 0,
+                                                                              "nextstrain": "None",
+                                                                              "designationDate": "Unknown"
+                                                                            }
+                                                                          ],
                                                                           "compressed_name": "PJ.2.1",
-                                                                          "num_children": 0,
+                                                                          "num_children": 2,
                                                                           "nextstrain": "26F",
                                                                           "designationDate": "2026-07-20"
                                                                         }
                                                                       ],
                                                                       "compressed_name": "PJ.2",
-                                                                      "num_children": 1,
+                                                                      "num_children": 3,
                                                                       "nextstrain": "24E",
                                                                       "designationDate": "2026-07-20"
                                                                     }
                                                                   ],
                                                                   "compressed_name": "MC.10.1.7",
-                                                                  "num_children": 3,
+                                                                  "num_children": 5,
                                                                   "nextstrain": "24E",
                                                                   "designationDate": "2025-02-04"
                                                                 },
@@ -24123,7 +24140,7 @@
                                                                 }
                                                               ],
                                                               "compressed_name": "MC.10.1",
-                                                              "num_children": 22,
+                                                              "num_children": 24,
                                                               "nextstrain": "24E",
                                                               "designationDate": "2024-10-20"
                                                             },
@@ -24312,7 +24329,7 @@
                                                             }
                                                           ],
                                                           "compressed_name": "MC.10",
-                                                          "num_children": 45,
+                                                          "num_children": 47,
                                                           "nextstrain": "24E",
                                                           "designationDate": "2024-08-15"
                                                         },
@@ -24920,7 +24937,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "KP.3.1.1",
-                                                      "num_children": 143,
+                                                      "num_children": 145,
                                                       "nextstrain": "24E",
                                                       "designationDate": "2024-05-28"
                                                     },
@@ -25074,7 +25091,7 @@
                                                     }
                                                   ],
                                                   "compressed_name": "KP.3.1",
-                                                  "num_children": 162,
+                                                  "num_children": 164,
                                                   "nextstrain": "24C",
                                                   "designationDate": "2024-05-16"
                                                 },
@@ -25606,7 +25623,7 @@
                                                 }
                                               ],
                                               "compressed_name": "KP.3",
-                                              "num_children": 225,
+                                              "num_children": 227,
                                               "nextstrain": "24C",
                                               "designationDate": "2024-03-17"
                                             },
@@ -25744,7 +25761,7 @@
                                             }
                                           ],
                                           "compressed_name": "JN.1.11.1",
-                                          "num_children": 504,
+                                          "num_children": 506,
                                           "nextstrain": "24B",
                                           "designationDate": "2024-01-22"
                                         },
@@ -25767,7 +25784,7 @@
                                         }
                                       ],
                                       "compressed_name": "JN.1.11",
-                                      "num_children": 507,
+                                      "num_children": 509,
                                       "nextstrain": "24A",
                                       "designationDate": "2024-01-11"
                                     },
@@ -28326,10 +28343,26 @@
                                                                               "num_children": 0,
                                                                               "nextstrain": "26D",
                                                                               "designationDate": "2026-08-17"
+                                                                            },
+                                                                            {
+                                                                              "name": "B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.3",
+                                                                              "children": [],
+                                                                              "compressed_name": "RF.5.3.3",
+                                                                              "num_children": 0,
+                                                                              "nextstrain": "None",
+                                                                              "designationDate": "Unknown"
+                                                                            },
+                                                                            {
+                                                                              "name": "B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.4",
+                                                                              "children": [],
+                                                                              "compressed_name": "RF.5.3.4",
+                                                                              "num_children": 0,
+                                                                              "nextstrain": "None",
+                                                                              "designationDate": "Unknown"
                                                                             }
                                                                           ],
                                                                           "compressed_name": "RF.5.3",
-                                                                          "num_children": 2,
+                                                                          "num_children": 4,
                                                                           "nextstrain": "26D",
                                                                           "designationDate": "2026-05-04"
                                                                         },
@@ -28360,7 +28393,7 @@
                                                                         }
                                                                       ],
                                                                       "compressed_name": "RF.5",
-                                                                      "num_children": 8,
+                                                                      "num_children": 10,
                                                                       "nextstrain": "26D",
                                                                       "designationDate": "2026-01-14"
                                                                     },
@@ -28374,13 +28407,13 @@
                                                                     }
                                                                   ],
                                                                   "compressed_name": "PY.1.1.1",
-                                                                  "num_children": 14,
+                                                                  "num_children": 16,
                                                                   "nextstrain": "25E",
                                                                   "designationDate": "2025-07-02"
                                                                 }
                                                               ],
                                                               "compressed_name": "PY.1.1",
-                                                              "num_children": 15,
+                                                              "num_children": 17,
                                                               "nextstrain": "25E",
                                                               "designationDate": "2025-06-16"
                                                             },
@@ -28451,7 +28484,7 @@
                                                             }
                                                           ],
                                                           "compressed_name": "PY.1",
-                                                          "num_children": 24,
+                                                          "num_children": 26,
                                                           "nextstrain": "25E",
                                                           "designationDate": "2025-06-07"
                                                         },
@@ -28514,7 +28547,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "LF.7.9.1",
-                                                      "num_children": 32,
+                                                      "num_children": 34,
                                                       "nextstrain": "24H",
                                                       "designationDate": "2025-05-14"
                                                     },
@@ -28577,7 +28610,7 @@
                                                     }
                                                   ],
                                                   "compressed_name": "LF.7.9",
-                                                  "num_children": 40,
+                                                  "num_children": 42,
                                                   "nextstrain": "24H",
                                                   "designationDate": "2025-03-12"
                                                 },
@@ -31360,21 +31393,38 @@
                                                               "children": [
                                                                 {
                                                                   "name": "XFG.6.5.1.1",
-                                                                  "children": [],
+                                                                  "children": [
+                                                                    {
+                                                                      "name": "XFG.6.5.1.1.1",
+                                                                      "children": [],
+                                                                      "compressed_name": "ST.1.1",
+                                                                      "num_children": 0,
+                                                                      "nextstrain": "None",
+                                                                      "designationDate": "Unknown"
+                                                                    },
+                                                                    {
+                                                                      "name": "XFG.6.5.1.1.2",
+                                                                      "children": [],
+                                                                      "compressed_name": "ST.1.2",
+                                                                      "num_children": 0,
+                                                                      "nextstrain": "None",
+                                                                      "designationDate": "Unknown"
+                                                                    }
+                                                                  ],
                                                                   "compressed_name": "ST.1",
-                                                                  "num_children": 0,
+                                                                  "num_children": 2,
                                                                   "nextstrain": "25C",
                                                                   "designationDate": "2026-04-27"
                                                                 }
                                                               ],
                                                               "compressed_name": "XFG.6.5.1",
-                                                              "num_children": 1,
+                                                              "num_children": 3,
                                                               "nextstrain": "25C",
                                                               "designationDate": "2025-10-07"
                                                             }
                                                           ],
                                                           "compressed_name": "XFG.6.5",
-                                                          "num_children": 2,
+                                                          "num_children": 4,
                                                           "nextstrain": "25C",
                                                           "designationDate": "2025-10-05"
                                                         },
@@ -31513,7 +31563,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "XFG.6",
-                                                      "num_children": 39,
+                                                      "num_children": 41,
                                                       "nextstrain": "25C",
                                                       "designationDate": "2025-06-14"
                                                     },
@@ -32575,13 +32625,13 @@
                                                   "otherParents": [
                                                     "B.1.1.529.2.86.1.1.11.1.1.1.3.8.1.2"
                                                   ],
-                                                  "num_children": 418,
+                                                  "num_children": 420,
                                                   "nextstrain": "25C",
                                                   "designationDate": "2025-03-12"
                                                 }
                                               ],
                                               "compressed_name": "LF.7",
-                                              "num_children": 615,
+                                              "num_children": 619,
                                               "nextstrain": "24H",
                                               "designationDate": "2024-08-15"
                                             },
@@ -32706,7 +32756,7 @@
                                             }
                                           ],
                                           "compressed_name": "JN.1.16.1",
-                                          "num_children": 646,
+                                          "num_children": 650,
                                           "nextstrain": "24A",
                                           "designationDate": "2024-03-14"
                                         },
@@ -32871,7 +32921,7 @@
                                         }
                                       ],
                                       "compressed_name": "JN.1.16",
-                                      "num_children": 666,
+                                      "num_children": 670,
                                       "nextstrain": "24A",
                                       "designationDate": "2024-02-01"
                                     },
@@ -35014,7 +35064,7 @@
                                     }
                                   ],
                                   "compressed_name": "JN.1",
-                                  "num_children": 1779,
+                                  "num_children": 1785,
                                   "nextstrain": "24A",
                                   "designationDate": "2023-09-29"
                                 },
@@ -35275,7 +35325,7 @@
                                 }
                               ],
                               "compressed_name": "BA.2.86.1",
-                              "num_children": 1811,
+                              "num_children": 1817,
                               "nextstrain": "23I",
                               "designationDate": "2023-09-05"
                             },
@@ -35407,7 +35457,7 @@
                             }
                           ],
                           "compressed_name": "BA.2.86",
-                          "num_children": 1827,
+                          "num_children": 1833,
                           "nextstrain": "23I",
                           "designationDate": "2023-08-17"
                         },
@@ -35760,7 +35810,7 @@
                         }
                       ],
                       "compressed_name": "BA.2",
-                      "num_children": 3611,
+                      "num_children": 3617,
                       "nextstrain": "21L",
                       "designationDate": "2021-12-07"
                     },
@@ -41470,13 +41520,13 @@
                     }
                   ],
                   "compressed_name": "B.1.1.529",
-                  "num_children": 4351,
+                  "num_children": 4357,
                   "nextstrain": "None",
                   "designationDate": "Unknown"
                 }
               ],
               "compressed_name": "B.1.1",
-              "num_children": 4911,
+              "num_children": 4917,
               "nextstrain": "20B",
               "designationDate": "Unknown"
             },
@@ -49674,7 +49724,7 @@
             }
           ],
           "compressed_name": "B.1",
-          "num_children": 5918,
+          "num_children": 5924,
           "nextstrain": "20A",
           "designationDate": "Unknown"
         },
@@ -50171,14 +50221,14 @@
         }
       ],
       "compressed_name": "B",
-      "num_children": 5980,
+      "num_children": 5986,
       "nextstrain": "19A",
       "designationDate": "Unknown"
     }
   ],
   "compressed_name": "SARS-CoV-2",
-  "num_children": 6015,
-  "lastChanged": "2026-12-06",
+  "num_children": 6021,
+  "lastChanged": "2026-12-14",
   "nextstrain": "None",
   "designationDate": "Unknown"
 }
