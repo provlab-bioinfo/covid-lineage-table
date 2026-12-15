@@ -11,6 +11,8 @@ class File:
 
     @property
     def sha(self):
+        if "sha" not in self.data:
+            raise Exception(f"No SHA in the file. Please check file.\n{self.data}")
         return self.data["sha"]
 
     @property
@@ -21,16 +23,16 @@ class File:
     def from_url(cls, url):
         r = requests.get(url)
         if (r.status_code != 200):
-            Exception(f"Error {r.status_code}. Please check download source.\n{r}")
+            raise Exception(f"Error {r.status_code}. Please check download source.\n{r.text}")
         if len(r.content) == 0:
-            Exception(f"No content in the downloaded file. Please check download source.\n{r}")
+            raise Exception(f"No content in the downloaded file. Please check download source.\n{r.text}")
         if not r.text.strip():
-            Exception(f"File is empty or contains only whitespace. Please check download source.\n{r}")
+            raise Exception(f"File is empty or contains only whitespace. Please check download source.\n{r.text}")
         
         data = r.json()
 
-        if not data["sha"]:
-            Exception(f"No SHA in the download. Please check download source.\n{r}")
+        if "sha" not in data:
+            raise Exception(f"No SHA in the download. Please check download source.\n{r.text}")
 
         return cls(data)
 
