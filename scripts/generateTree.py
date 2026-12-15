@@ -10,9 +10,7 @@ os.chdir(os.path.dirname(__file__))
 def check_pango_designation(path = "../data/db.json", url = "https://api.github.com/repos/cov-lineages/pango-designation/contents/lineage_notes.txt?ref=master"):
     # load the db
     db = DB(path=path)
-
     new_file = File.from_url(url)
-
     last_file = db.get_last()
 
     # check for sha in db
