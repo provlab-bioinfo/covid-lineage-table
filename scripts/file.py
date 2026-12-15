@@ -20,9 +20,18 @@ class File:
     @classmethod
     def from_url(cls, url):
         r = requests.get(url)
+        if (r.status_code != 200):
+            Exception(f"Error {r.status_code}. Please check download source.\n{r}")
         if len(r.content) == 0:
-            Exception("No content in the downloaded file. Please check download source.")
+            Exception(f"No content in the downloaded file. Please check download source.\n{r}")
+        if not r.text.strip():
+            Exception(f"File is empty or contains only whitespace. Please check download source.\n{r}")
+        
         data = r.json()
+
+        if not data["sha"]:
+            Exception(f"No SHA in the download. Please check download source.\n{r}")
+
         return cls(data)
 
     def diff(self, text):
