@@ -386,7 +386,7 @@ treeJSON = d3.json("ncov_tree_data.json", function (error, treeData) {
             <tr><td style='text-align: right;'>SHIFT + Click:</td><td>Toggle Grouping/Ignore</td></tr> \
             <tr><td style='text-align: right;'>ALT + Click:</td><td>Assign as Subgroup</td></tr> \
             </table><br> \
-            Database last updated: <a href='https://mdu-phl.github.io/pango-watch/'>${treeData.lastChanged}</a>`      
+            Database last updated: <a href='https://github.com/cov-lineages/pango-designation/commits/master/lineages.csv'>${treeData.lastChanged}</a>`      
         })
     
     var tooltip = d3.select("body")
