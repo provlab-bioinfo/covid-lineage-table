@@ -24,12 +24,13 @@ jobs:
       - name: create environment with mamba
         uses: mamba-org/setup-micromamba@v2
         with:
-          environment-file: envs/conda-linux-64.lock
+          environment-file: envs/conda-lock.yml
           environment-name: covid-lineage-table
+          cache-downloads: true
           cache-environment: true
 
       - name: execute py script
-        shell: bash -l {0}
+        shell: micromamba-shell {0}
         env:
           GH_TOKEN: ${{ secrets.PAT_TOKEN }}
         run: python scripts/generateTree.py
