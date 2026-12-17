@@ -7,4 +7,5 @@ dependencies:
   - python=3.10
   - requests
   - typer
+  - pip
 prefix: /nfs/APL_Genomics/apps/production/miniconda/envs/covid-lineage-table
