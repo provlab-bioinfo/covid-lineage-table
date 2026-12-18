@@ -10690,9 +10690,21 @@
                                                                                                                 },
                                                                                                                 {
                                                                                                                   "name": "XDV.1.5.1.1.8.1.2.8.1.5",
-                                                                                                                  "children": [],
+                                                                                                                  "children": [
+                                                                                                                    {
+                                                                                                                      "name": "XHJ",
+                                                                                                                      "children": [],
+                                                                                                                      "compressed_name": "XHJ",
+                                                                                                                      "otherParents": [
+                                                                                                                        "B.1.1.529.2.86.1.1.11.1.3.1.1.10.1.7.2.1"
+                                                                                                                      ],
+                                                                                                                      "num_children": 0,
+                                                                                                                      "nextstrain": "None",
+                                                                                                                      "designationDate": "Unknown"
+                                                                                                                    }
+                                                                                                                  ],
                                                                                                                   "compressed_name": "RC.5",
-                                                                                                                  "num_children": 0,
+                                                                                                                  "num_children": 1,
                                                                                                                   "nextstrain": "25B",
                                                                                                                   "designationDate": "2026-03-14"
                                                                                                                 },
@@ -10780,7 +10792,7 @@
                                                                                                                 }
                                                                                                               ],
                                                                                                               "compressed_name": "PQ.2.8.1",
-                                                                                                              "num_children": 20,
+                                                                                                              "num_children": 21,
                                                                                                               "nextstrain": "25B",
                                                                                                               "designationDate": "2025-10-02"
                                                                                                             },
@@ -10794,7 +10806,7 @@
                                                                                                             }
                                                                                                           ],
                                                                                                           "compressed_name": "PQ.2.8",
-                                                                                                          "num_children": 22,
+                                                                                                          "num_children": 23,
                                                                                                           "nextstrain": "25B",
                                                                                                           "designationDate": "2025-10-02"
                                                                                                         },
@@ -10901,7 +10913,7 @@
                                                                                                         }
                                                                                                       ],
                                                                                                       "compressed_name": "PQ.2",
-                                                                                                      "num_children": 93,
+                                                                                                      "num_children": 94,
                                                                                                       "nextstrain": "25B",
                                                                                                       "designationDate": "2025-05-20"
                                                                                                     },
@@ -12444,13 +12456,13 @@
                                                                                                     }
                                                                                                   ],
                                                                                                   "compressed_name": "NB.1.8.1",
-                                                                                                  "num_children": 286,
+                                                                                                  "num_children": 287,
                                                                                                   "nextstrain": "25B",
                                                                                                   "designationDate": "2025-03-12"
                                                                                                 }
                                                                                               ],
                                                                                               "compressed_name": "NB.1.8",
-                                                                                              "num_children": 287,
+                                                                                              "num_children": 288,
                                                                                               "nextstrain": "24D",
                                                                                               "designationDate": "2025-03-12"
                                                                                             },
@@ -12496,19 +12508,19 @@
                                                                                             }
                                                                                           ],
                                                                                           "compressed_name": "NB.1",
-                                                                                          "num_children": 310,
+                                                                                          "num_children": 311,
                                                                                           "nextstrain": "24D",
                                                                                           "designationDate": "2024-10-20"
                                                                                         }
                                                                                       ],
                                                                                       "compressed_name": "XDV.1.5.1",
-                                                                                      "num_children": 311,
+                                                                                      "num_children": 312,
                                                                                       "nextstrain": "24D",
                                                                                       "designationDate": "2024-10-20"
                                                                                     }
                                                                                   ],
                                                                                   "compressed_name": "XDV.1.5",
-                                                                                  "num_children": 312,
+                                                                                  "num_children": 313,
                                                                                   "nextstrain": "24D",
                                                                                   "designationDate": "2024-08-15"
                                                                                 },
@@ -12629,7 +12641,7 @@
                                                                                 }
                                                                               ],
                                                                               "compressed_name": "XDV.1",
-                                                                              "num_children": 332,
+                                                                              "num_children": 333,
                                                                               "nextstrain": "24D",
                                                                               "designationDate": "2024-04-02"
                                                                             }
@@ -12638,7 +12650,7 @@
                                                                           "otherParents": [
                                                                             "B.1.1.529.2.86.1.1"
                                                                           ],
-                                                                          "num_children": 333,
+                                                                          "num_children": 334,
                                                                           "nextstrain": "recombinant",
                                                                           "designationDate": "2024-04-02"
                                                                         }
@@ -12647,13 +12659,13 @@
                                                                       "otherParents": [
                                                                         "XBB.1.19.1.5.1"
                                                                       ],
-                                                                      "num_children": 334,
+                                                                      "num_children": 335,
                                                                       "nextstrain": "recombinant",
                                                                       "designationDate": "2023-11-21"
                                                                     }
                                                                   ],
                                                                   "compressed_name": "FL.13.4",
-                                                                  "num_children": 336,
+                                                                  "num_children": 337,
                                                                   "nextstrain": "23D",
                                                                   "designationDate": "2023-10-15"
                                                                 },
@@ -12667,7 +12679,7 @@
                                                                 }
                                                               ],
                                                               "compressed_name": "FL.13",
-                                                              "num_children": 343,
+                                                              "num_children": 344,
                                                               "nextstrain": "23D",
                                                               "designationDate": "2023-05-23"
                                                             },
@@ -13238,7 +13250,7 @@
                                                             }
                                                           ],
                                                           "compressed_name": "XBB.1.9.1",
-                                                          "num_children": 483,
+                                                          "num_children": 484,
                                                           "nextstrain": "23D",
                                                           "designationDate": "2023-01-09"
                                                         },
@@ -14880,7 +14892,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "XBB.1.9",
-                                                      "num_children": 676,
+                                                      "num_children": 677,
                                                       "nextstrain": "23D",
                                                       "designationDate": "2023-01-09"
                                                     },
@@ -17154,7 +17166,7 @@
                                                     }
                                                   ],
                                                   "compressed_name": "XBB.1",
-                                                  "num_children": 1221,
+                                                  "num_children": 1222,
                                                   "nextstrain": "22F",
                                                   "designationDate": "2022-10-03"
                                                 },
@@ -18296,13 +18308,13 @@
                                               "otherParents": [
                                                 "B.1.1.529.2.10.1.1"
                                               ],
-                                              "num_children": 1356,
+                                              "num_children": 1357,
                                               "nextstrain": "22F",
                                               "designationDate": "2022-09-17"
                                             }
                                           ],
                                           "compressed_name": "BM.1.1.1",
-                                          "num_children": 1363,
+                                          "num_children": 1364,
                                           "nextstrain": "22D",
                                           "designationDate": "2022-09-18"
                                         },
@@ -18392,13 +18404,13 @@
                                         }
                                       ],
                                       "compressed_name": "BM.1.1",
-                                      "num_children": 1374,
+                                      "num_children": 1375,
                                       "nextstrain": "22D",
                                       "designationDate": "2022-09-03"
                                     }
                                   ],
                                   "compressed_name": "BM.1",
-                                  "num_children": 1375,
+                                  "num_children": 1376,
                                   "nextstrain": "22D",
                                   "designationDate": "2022-08-30"
                                 },
@@ -19209,7 +19221,7 @@
                                 }
                               ],
                               "compressed_name": "BA.2.75.3",
-                              "num_children": 1473,
+                              "num_children": 1474,
                               "nextstrain": "22D",
                               "designationDate": "2022-08-21"
                             },
@@ -19901,7 +19913,7 @@
                             }
                           ],
                           "compressed_name": "BA.2.75",
-                          "num_children": 1580,
+                          "num_children": 1581,
                           "nextstrain": "22D",
                           "designationDate": "2022-06-24"
                         },
@@ -29187,16 +29199,27 @@
                                                                       "num_children": 0,
                                                                       "nextstrain": "26A",
                                                                       "designationDate": "2026-08-25"
+                                                                    },
+                                                                    {
+                                                                      "name": "XHG",
+                                                                      "children": [],
+                                                                      "compressed_name": "XHG",
+                                                                      "otherParents": [
+                                                                        "XDV.1.5.1.1.8.1.2.1.11.3.1"
+                                                                      ],
+                                                                      "num_children": 0,
+                                                                      "nextstrain": "None",
+                                                                      "designationDate": "Unknown"
                                                                     }
                                                                   ],
                                                                   "compressed_name": "TJ.1",
-                                                                  "num_children": 1,
+                                                                  "num_children": 2,
                                                                   "nextstrain": "26A",
                                                                   "designationDate": "2026-08-25"
                                                                 }
                                                               ],
                                                               "compressed_name": "XFG.1.1.8",
-                                                              "num_children": 2,
+                                                              "num_children": 3,
                                                               "nextstrain": "26A",
                                                               "designationDate": "2026-08-03"
                                                             },
@@ -29251,7 +29274,7 @@
                                                             }
                                                           ],
                                                           "compressed_name": "XFG.1.1",
-                                                          "num_children": 19,
+                                                          "num_children": 20,
                                                           "nextstrain": "26A",
                                                           "designationDate": "2025-09-11"
                                                         },
@@ -29273,7 +29296,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "XFG.1",
-                                                      "num_children": 22,
+                                                      "num_children": 23,
                                                       "nextstrain": "25C",
                                                       "designationDate": "2025-05-04"
                                                     },
@@ -31591,16 +31614,27 @@
                                                                   "num_children": 0,
                                                                   "nextstrain": "25C",
                                                                   "designationDate": "2026-08-20"
+                                                                },
+                                                                {
+                                                                  "name": "XHH",
+                                                                  "children": [],
+                                                                  "compressed_name": "XHH",
+                                                                  "otherParents": [
+                                                                    "XDV.1.5.1.1.8.1.17.7.2.1.2"
+                                                                  ],
+                                                                  "num_children": 0,
+                                                                  "nextstrain": "None",
+                                                                  "designationDate": "Unknown"
                                                                 }
                                                               ],
                                                               "compressed_name": "XFG.6.13.2",
-                                                              "num_children": 1,
+                                                              "num_children": 2,
                                                               "nextstrain": "25C",
                                                               "designationDate": "2026-06-25"
                                                             }
                                                           ],
                                                           "compressed_name": "XFG.6.13",
-                                                          "num_children": 4,
+                                                          "num_children": 5,
                                                           "nextstrain": "25C",
                                                           "designationDate": "2026-03-14"
                                                         },
@@ -31640,7 +31674,7 @@
                                                         }
                                                       ],
                                                       "compressed_name": "XFG.6",
-                                                      "num_children": 46,
+                                                      "num_children": 47,
                                                       "nextstrain": "25C",
                                                       "designationDate": "2025-06-14"
                                                     },
@@ -32721,13 +32755,13 @@
                                                   "otherParents": [
                                                     "B.1.1.529.2.86.1.1.11.1.1.1.3.8.1.2"
                                                   ],
-                                                  "num_children": 427,
+                                                  "num_children": 429,
                                                   "nextstrain": "25C",
                                                   "designationDate": "2025-03-12"
                                                 }
                                               ],
                                               "compressed_name": "LF.7",
-                                              "num_children": 626,
+                                              "num_children": 628,
                                               "nextstrain": "24H",
                                               "designationDate": "2024-08-15"
                                             },
@@ -32852,7 +32886,7 @@
                                             }
                                           ],
                                           "compressed_name": "JN.1.16.1",
-                                          "num_children": 657,
+                                          "num_children": 659,
                                           "nextstrain": "24A",
                                           "designationDate": "2024-03-14"
                                         },
@@ -33017,7 +33051,7 @@
                                         }
                                       ],
                                       "compressed_name": "JN.1.16",
-                                      "num_children": 677,
+                                      "num_children": 679,
                                       "nextstrain": "24A",
                                       "designationDate": "2024-02-01"
                                     },
@@ -35184,7 +35218,7 @@
                                     }
                                   ],
                                   "compressed_name": "JN.1",
-                                  "num_children": 1795,
+                                  "num_children": 1797,
                                   "nextstrain": "24A",
                                   "designationDate": "2023-09-29"
                                 },
@@ -35445,7 +35479,7 @@
                                 }
                               ],
                               "compressed_name": "BA.2.86.1",
-                              "num_children": 1827,
+                              "num_children": 1829,
                               "nextstrain": "23I",
                               "designationDate": "2023-09-05"
                             },
@@ -35577,7 +35611,7 @@
                             }
                           ],
                           "compressed_name": "BA.2.86",
-                          "num_children": 1843,
+                          "num_children": 1845,
                           "nextstrain": "23I",
                           "designationDate": "2023-08-17"
                         },
@@ -35930,7 +35964,7 @@
                         }
                       ],
                       "compressed_name": "BA.2",
-                      "num_children": 3631,
+                      "num_children": 3634,
                       "nextstrain": "21L",
                       "designationDate": "2021-12-07"
                     },
@@ -41675,13 +41709,13 @@
                     }
                   ],
                   "compressed_name": "B.1.1.529",
-                  "num_children": 4375,
+                  "num_children": 4378,
                   "nextstrain": "None",
                   "designationDate": "Unknown"
                 }
               ],
               "compressed_name": "B.1.1",
-              "num_children": 4935,
+              "num_children": 4938,
               "nextstrain": "20B",
               "designationDate": "Unknown"
             },
@@ -49879,7 +49913,7 @@
             }
           ],
           "compressed_name": "B.1",
-          "num_children": 5942,
+          "num_children": 5945,
           "nextstrain": "20A",
           "designationDate": "Unknown"
         },
@@ -50376,14 +50410,14 @@
         }
       ],
       "compressed_name": "B",
-      "num_children": 6004,
+      "num_children": 6007,
       "nextstrain": "19A",
       "designationDate": "Unknown"
     }
   ],
   "compressed_name": "SARS-CoV-2",
-  "num_children": 6039,
-  "lastChanged": "2026-12-17",
+  "num_children": 6042,
+  "lastChanged": "2026-12-18",
   "nextstrain": "None",
   "designationDate": "Unknown"
 }
